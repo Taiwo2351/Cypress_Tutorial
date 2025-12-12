@@ -1,0 +1,20 @@
+{
+  "name": "cypress_tutorial",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": ".\\node_modules\\.bin\\cypress run --config pageLoadTimeout=100000", 
+    "runtests": "npm run test",
+    "testing": "npx cypress open"
+  },
+  "dependencies": {
+    "cypress": "^15.7.1"
+  },
+  "devDependencies": {
+    "cypress-xpath": "^2.0.1"
+  }
+}
